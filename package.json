@@ -1,0 +1,49 @@
+{
+  "name": "memecoin-copycat-checker",
+  "version": "1.0.0",
+  "description": "Find the original memecoin: list every coin using the same ticker or name, oldest first, with market cap and liquidity, so you buy the real one and not a copycat. Solana and pump.fun. memecoinapi.com",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "memecoin-copycat-checker": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "memecoin",
+    "solana",
+    "pumpfun",
+    "pump-fun",
+    "crypto",
+    "memecoin-api",
+    "solana-api",
+    "web3",
+    "copycat",
+    "fake-token",
+    "scam-detection",
+    "ticker",
+    "token-search",
+    "rug-check",
+    "memecoin-safety",
+    "pumpfun-api",
+    "cli",
+    "nodejs",
+    "token-safety"
+  ],
+  "homepage": "https://memecoinapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixtrade/memecoin-copycat-checker.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
