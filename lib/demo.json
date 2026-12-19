@@ -1,0 +1,51 @@
+{
+  "routes": {
+    "/v1/memecoin/token/[^/]+/copycats": "copycats"
+  },
+  "args": {
+    "_": [
+      "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump"
+    ]
+  },
+  "fixtures": {
+    "copycats": {
+      "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+      "symbol": "NELSON",
+      "name": "NELSON",
+      "matches": [
+        {
+          "mint": "EMLrZ9HPGG8WJvy2DgkkCm8TfyZ2SgnhArm3oEWjx8NU",
+          "name": "NELSON",
+          "symbol": "$NELSON",
+          "created_at": "2024-04-15T19:31:20.000Z",
+          "market_cap_usd": 3172,
+          "liquidity_usd": 3936.3,
+          "is_this_coin": false
+        },
+        {
+          "mint": "B1ZQ1ezDF6c5LXLeK9CUBYEJey52vHRuoem1yS2Gpump",
+          "name": "Nelson the terrier",
+          "symbol": "Nelson",
+          "created_at": "2024-10-10T16:16:46.000Z",
+          "market_cap_usd": 1517,
+          "liquidity_usd": 2686.39,
+          "is_this_coin": false
+        },
+        {
+          "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+          "name": "nelson",
+          "symbol": "nelson",
+          "created_at": "2026-11-28T17:08:43.000Z",
+          "market_cap_usd": 598722,
+          "liquidity_usd": 58077.85,
+          "is_this_coin": false
+        }
+      ],
+      "copycats": 16,
+      "oldest": "EMLrZ9HPGG8WJvy2DgkkCm8TfyZ2SgnhArm3oEWjx8NU",
+      "this_is_oldest": false,
+      "note": "Coins DexScreener's search returns with the same ticker or exact name. Oldest first: the first is most likely the original.",
+      "source": "DexScreener's public API."
+    }
+  }
+}
