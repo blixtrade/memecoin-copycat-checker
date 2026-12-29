@@ -12,7 +12,7 @@ export function view(d) {
   const oldest = m[0];
   const me = m.find((x) => x.is_this_coin);
   const verdict = !m.length ? 'No other coin uses this ticker or name.' : oldest?.is_this_coin ? 'This looks like the original: it is the oldest of ' + m.length + '.' : 'Careful: ' + m.filter((x) => !x.is_this_coin && me && Date.parse(x.created_at) < Date.parse(me.created_at)).length + ' older coin(s) use this name. Oldest: ' + oldest.mint;
-  return ['$' + d.symbol + '  ' + d.mint, verdict, '', table(m, [['CREATED', (x) => (x.created_at || '').slice(0, 10)], ['TICKER', (x) => x.symbol], ['NAME', (x) => (x.name || '').slice(0, 22)], ['MCAP', (x) => usd(x.market_cap_usd)], ['LIQUIDITY', (x) => usd(x.liquidity_usd)], ['MINT', (x) => x.mint + (x.is_this_coin ? '  <- this one' : '')]])].join('\n');
+  return [(d.symbol ? '$' + d.symbol + '  ' : '') + d.mint, verdict, '', table(m, [['CREATED', (x) => (x.created_at || '').slice(0, 10)], ['TICKER', (x) => x.symbol], ['NAME', (x) => (x.name || '').slice(0, 22)], ['MCAP', (x) => usd(x.market_cap_usd)], ['LIQUIDITY', (x) => usd(x.liquidity_usd)], ['MINT', (x) => x.mint + (x.is_this_coin ? '  <- this one' : '')]])].join('\n');
 }
 
 export async function run(args) {
